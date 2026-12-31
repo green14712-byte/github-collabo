@@ -2,7 +2,7 @@
 name: "✨ Feature Request"
 about: 새로운 기능 제안을 남겨주세요
 title: "[FEAT] "
-labels: 백엔드, 인프라 및 자동, 프론트엔드
+labels: 백엔드, 인프라 및 자동화, 프론트엔드
 assignees: ''
 
 ---
